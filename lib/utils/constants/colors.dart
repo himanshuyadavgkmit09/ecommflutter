@@ -49,4 +49,6 @@ class HColors {
   static const Color greyLight = Color(0xFFEEEEEE);
   static const Color greyDark = Color(0xFF616161);
   static const Color grey = Color(0xFF9E9E9E);
+
+  static get lightGrey => null;
 }

@@ -21,6 +21,7 @@ dependencies:
   url_launcher: ^6.3.2
   flutter_native_splash: ^2.4.7
   smooth_page_indicator: ^1.2.1
+  carousel_slider: ^5.1.1
 
   # Icons
   iconsax: ^0.0.8
@@ -51,6 +52,7 @@ flutter:
     - assets/logos/hy_logo_dark.png
     - assets/logos/hy_logo_light.png
     - assets/images/on_boarding_images/
+    - assets/promoImage/
 
   #---------./Local Fonts ----------#
 

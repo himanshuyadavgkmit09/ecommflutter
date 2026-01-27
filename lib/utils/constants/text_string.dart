@@ -41,5 +41,5 @@ class HTextStrings {
   static const String homeTitle = 'Home';
   static const String categoriesTitle = 'Categories';
   static const String homeAppbarTitle = 'Good day for shopping';
-  static const String homeAppBarSubtitle = 'Find your favorite products';
+  static const String homeAppBarSubtitle = 'Yadav Himanshu';
 }

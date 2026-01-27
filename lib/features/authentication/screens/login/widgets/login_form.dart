@@ -66,6 +66,7 @@ class LoginForm extends StatelessWidget {
               ),
             ),
             const SizedBox(height: HSizes.spaceBetweenItemes),
+
             SizedBox(
               width: double.infinity,
               child: OutlinedButton(

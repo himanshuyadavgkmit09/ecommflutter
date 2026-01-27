@@ -18,4 +18,10 @@ class HImageStrings {
       'assets/images/on_boarding_images/payment.gif';
   static const String onBoardingImage3 =
       'assets/images/on_boarding_images/delhivery.gif';
+
+  //home images
+  static const String homeImage1 = 'assets/promoImage/promoImg.jpg';
+  static const String homeImage2 = 'assets/promoImage/banner4.jpg';
+  static const String homeImage3 = 'assets/promoImage/banner5.jpg';
+  static const String homeImage4 = 'assets/promoImage/banner7.webp';
 }

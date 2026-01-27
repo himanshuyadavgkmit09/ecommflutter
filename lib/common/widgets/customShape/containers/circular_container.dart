@@ -10,6 +10,7 @@ class HCircularContainer extends StatelessWidget {
     this.width = 400,
     this.padding = 0,
     this.radius = 400,
+    this.margin = EdgeInsets.zero,
   });
 
   final double? width;
@@ -18,15 +19,17 @@ class HCircularContainer extends StatelessWidget {
   final double padding;
   final Widget? child;
   final Color backgroundColor;
+  final EdgeInsets? margin;
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 400,
-      height: 400,
-      padding: const EdgeInsets.all(0),
+      width: width,
+      height: height,
+      margin: margin,
+      padding: EdgeInsets.all(padding),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(400),
+        borderRadius: BorderRadius.circular(radius),
         // ignore: deprecated_member_use
         color: HColors.textWhite.withOpacity(0.1),
       ),
